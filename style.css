@@ -25,8 +25,8 @@
   --custom-accent: #A24F0B;
   --custom-drop: #67929e;
 
-  --main-bird: url('https://static-assets.codecademy.com/Courses/Learn-CSS/Projects/bird2.jpg');
-  --night-bird: url('https://static-assets.codecademy.com/Courses/Learn-CSS/Projects/bird3.jpg');
+  --main-bird: url('images/hummingbird.jpg');
+  --night-bird: url('images/owl.jpg');
 
   --path-value-1: 20%;
   --path-value-2: 80%;
